@@ -170,6 +170,13 @@ jobs:
             fi
           done
 
+          for pdaf in libpdCustomParam_Cam1.bin libpdCustomParam_Cam2.bin libpdCustomParam_Cam3.bin; do
+            if [ -e "$MOUNT_POINT/lib64/camera/$pdaf" ] && [ ! -e "$REPO_ODM_ROOT/lib64/camera/$pdaf" ]; then
+              cp -Pf "$MOUNT_POINT/lib64/camera/$pdaf" "$REPO_ODM_ROOT/lib64/camera/$pdaf"
+              echo "+ [ADDED]     lib64/camera/$pdaf" >> "$CURRENT_REPORT"
+            fi
+          done
+
           {
             echo '```'
             echo

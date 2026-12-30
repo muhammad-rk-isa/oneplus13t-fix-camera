@@ -4,4 +4,4 @@ version=CPH2723_17.0.1.201
 versionCode=18
 author=kinginu
 description=Fix camera for OnePlus 13T on OxygenOS.
-updateJson=https://raw.githubusercontent.com/kinginu/oneplus13t-fix-camera/main/update.json
+updateJson=https://raw.githubusercontent.com/muhammad-rk-isa/oneplus13t-fix-camera/main/update.json

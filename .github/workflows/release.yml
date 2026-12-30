@@ -69,7 +69,7 @@ jobs:
       - name: Update update.json
         run: |
           ver="${{ inputs.version }}"
-          zip_url="https://github.com/kinginu/oneplus13t-fix-camera/releases/download/${ver}/oneplus13t-fix-camera-${ver}.zip"
+          zip_url="https://github.com/${{ github.repository }}/releases/download/${ver}/oneplus13t-fix-camera-${ver}.zip"
           jq \
             --arg ver "$ver" \
             --arg code "${{ steps.versioning.outputs.new_code }}" \
